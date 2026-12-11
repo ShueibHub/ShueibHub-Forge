@@ -11,14 +11,14 @@
 <p><i>Building practical software with a focus on simplicity, usefulness, and a clean user experience.</i></p>
 
 [![Platform: Android](https://img.shields.io/badge/Platform-Android-3DDC84?style=for-the-badge&logo=android&logoColor=white)](#projects)
-[![Projects: 2](https://img.shields.io/badge/Projects-2-FF6B1A?style=for-the-badge)](#projects)
+[![Projects: 3](https://img.shields.io/badge/Projects-3-FF6B1A?style=for-the-badge)](#projects)
 [![Privacy-conscious](https://img.shields.io/badge/Privacy-Conscious-1F6FEB?style=for-the-badge)](#approach)
 [![GitHub: @ShueibHub](https://img.shields.io/badge/GitHub-%40ShueibHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShueibHub)
 [![YouTube: @ShueibHub](https://img.shields.io/badge/YouTube-%40ShueibHub-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@ShueibHub)
 
 <br>
 
-**[Projects](#projects)** &nbsp;•&nbsp; **[KeyForge](#keyforge)** &nbsp;•&nbsp; **[ProgForge](#progforge)** &nbsp;•&nbsp; **[Approach](#approach)** &nbsp;•&nbsp; **[Contact](#contact--links)**
+**[Projects](#projects)** &nbsp;•&nbsp; **[KeyForge](#keyforge)** &nbsp;•&nbsp; **[ProgForge](#progforge)** &nbsp;•&nbsp; **[Win11Forge](#win11forge)** &nbsp;•&nbsp; **[Approach](#approach)** &nbsp;•&nbsp; **[Contact](#contact--links)**
 
 🌐 **English** &nbsp;|&nbsp; **[العربية](#arabic)**
 
@@ -40,6 +40,7 @@ Selected apps from the Forge — practical tools, kept simple.
 |:-:|:--|:--|:-:|:-:|:-:|
 | 🔑 | **[KeyForge](#keyforge)** | Keystore & app-signing utility | Android | v1.0 | [⬇️ APK](https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0/KeyForge-v1.0.apk) |
 | ⌨️ | **[ProgForge](#progforge)** | Programming-focused keyboard | Android | v1.0 | [⬇️ APK](https://github.com/ShueibHub/ShueibHub-Forge/releases/download/v1.0/ProgForge-v1.0.apk) |
+| 🪟 | **[Win11Forge](#win11forge)** | Windows 11 style desktop experience | Android | v1.0 | [⬇️ APK](https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0v/Win11Forge-v1.0.apk) |
 
 ### KeyForge
 
@@ -101,9 +102,38 @@ Selected apps from the Forge — practical tools, kept simple.
 
 </div>
 
+### Win11Forge
+
+> **A Windows 11 style desktop experience for Android, built with Jetpack Compose and Material3.**
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Version](https://img.shields.io/badge/Version-v1.0-FF6B1A?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Desktop_UI-1F6FEB?style=flat-square)
+![Ads](https://img.shields.io/badge/Ads-None-2EA043?style=flat-square)
+![In-app purchases](https://img.shields.io/badge/In--app_purchases-None-2EA043?style=flat-square)
+
+- 🪟 **A familiar desktop** — draggable windows, taskbar, Start menu, search, Action Center and system tray panels.
+- 📂 **File Explorer** — browse storage, open ZIP archives, and run common file and archive operations.
+- 🎬 **Built-in apps** — media player for video, music and images, PDF viewer with ink, text editor with code highlighting, Task Manager, CMD and Calculator.
+- ⚙️ **Make it yours** — a Settings window, on-screen keyboard, weather, and an Arabic and English interface.
+
+<div align="center">
+
+[![Download Win11Forge v1.0](https://img.shields.io/badge/Download-Win11Forge_v1.0-FF6B1A?style=for-the-badge&logo=android&logoColor=white&labelColor=21262D)](https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0v/Win11Forge-v1.0.apk)
+[![All releases](https://img.shields.io/badge/Releases-View_all-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShueibHub/ShueibHub-Forge/releases)
+
+<br>
+
+<img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv1.webp" alt="Win11Forge screenshot 1" width="24%">
+<img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv2.webp" alt="Win11Forge screenshot 2" width="24%">
+<img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv3.webp" alt="Win11Forge screenshot 3" width="24%">
+<img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv4.webp" alt="Win11Forge screenshot 4" width="24%">
+
+</div>
+
 ### Installation
 
-Both apps are distributed as APK files through GitHub Releases.
+All apps are distributed as APK files through GitHub Releases.
 
 <details>
 <summary><b>📥 How to install an APK on Android</b></summary>
@@ -160,7 +190,7 @@ Other repositories and experiments are available on the [ShueibHub GitHub profil
 
 **[English](#readme-top)** &nbsp;|&nbsp; **العربية**
 
-**[المشاريع](#ar-projects)** &nbsp;•&nbsp; **[KeyForge](#ar-keyforge)** &nbsp;•&nbsp; **[ProgForge](#ar-progforge)** &nbsp;•&nbsp; **[المنهج](#ar-approach)** &nbsp;•&nbsp; **[التواصل](#ar-contact)**
+**[المشاريع](#ar-projects)** &nbsp;•&nbsp; **[KeyForge](#ar-keyforge)** &nbsp;•&nbsp; **[ProgForge](#ar-progforge)** &nbsp;•&nbsp; **[Win11Forge](#ar-win11forge)** &nbsp;•&nbsp; **[المنهج](#ar-approach)** &nbsp;•&nbsp; **[التواصل](#ar-contact)**
 
 </div>
 
@@ -180,6 +210,7 @@ Other repositories and experiments are available on the [ShueibHub GitHub profil
 |:-:|:--|:--|:-:|:-:|:-:|
 | 🔑 | **[KeyForge](#ar-keyforge)** | إدارة مفاتيح التوقيع وملفات Keystore | Android | v1.0 | [⬇️ تحميل APK](https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0/KeyForge-v1.0.apk) |
 | ⌨️ | **[ProgForge](#ar-progforge)** | لوحة مفاتيح مخصصة للبرمجة | Android | v1.0 | [⬇️ تحميل APK](https://github.com/ShueibHub/ShueibHub-Forge/releases/download/v1.0/ProgForge-v1.0.apk) |
+| 🪟 | **[Win11Forge](#ar-win11forge)** | تجربة سطح مكتب بستايل ويندوز 11 | Android | v1.0 | [⬇️ تحميل APK](https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0v/Win11Forge-v1.0.apk) |
 
 ### <a id="ar-keyforge"></a>KeyForge
 
@@ -241,9 +272,38 @@ Other repositories and experiments are available on the [ShueibHub GitHub profil
 
 </div>
 
+### <a id="ar-win11forge"></a>Win11Forge
+
+> **تجربة سطح مكتب بستايل ويندوز 11 على أجهزة Android، مبنية بـ Jetpack Compose وMaterial3.**
+
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat-square&logo=android&logoColor=white)
+![Version](https://img.shields.io/badge/Version-v1.0-FF6B1A?style=flat-square)
+![Type](https://img.shields.io/badge/Type-Desktop_UI-1F6FEB?style=flat-square)
+![Ads](https://img.shields.io/badge/Ads-None-2EA043?style=flat-square)
+![In-app purchases](https://img.shields.io/badge/In--app_purchases-None-2EA043?style=flat-square)
+
+- 🪟 **سطح مكتب مألوف** — نوافذ قابلة للسحب، وشريط مهام، وقائمة ابدأ، وبحث، ومركز إجراءات، وقوائم شريط النظام.
+- 📂 **مستكشف الملفات** — تصفح التخزين، وفتح ملفات ZIP، وتنفيذ عمليات الملفات والأرشفة الشائعة.
+- 🎬 **تطبيقات مدمجة** — مشغل وسائط للفيديو والموسيقى والصور، وعارض PDF مع الكتابة والرسم، ومحرر نصوص مع تلوين الأكواد، ومدير المهام وCMD وآلة حاسبة.
+- ⚙️ **خصّصه على ذوقك** — نافذة إعدادات، ولوحة مفاتيح على الشاشة، وطقس، وواجهة بالعربي والإنجليزي.
+
+<div align="center" dir="ltr">
+
+[![Download Win11Forge v1.0](https://img.shields.io/badge/Download-Win11Forge_v1.0-FF6B1A?style=for-the-badge&logo=android&logoColor=white&labelColor=21262D)](https://github.com/ShueibHub/ShueibHub-Forge/releases/download/1.0v/Win11Forge-v1.0.apk)
+[![All releases](https://img.shields.io/badge/Releases-View_all-21262D?style=for-the-badge&logo=github&logoColor=white)](https://github.com/ShueibHub/ShueibHub-Forge/releases)
+
+<br>
+
+<img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv1.webp" alt="Win11Forge screenshot 1" width="24%">
+<img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv2.webp" alt="Win11Forge screenshot 2" width="24%">
+<img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv3.webp" alt="Win11Forge screenshot 3" width="24%">
+<img src="https://cdn.jsdelivr.net/gh/ShueibHub/Win11Forge@main/win11forge_pv4.webp" alt="Win11Forge screenshot 4" width="24%">
+
+</div>
+
 ### <a id="ar-install"></a>التثبيت
 
-يتوفر التطبيقان كملفات APK عبر GitHub Releases.
+تتوفر التطبيقات كملفات APK عبر GitHub Releases.
 
 <details>
 <summary><b>📥 طريقة تثبيت ملف APK على Android</b></summary>
